@@ -1,3 +1,7 @@
+
+  <img align="center" alt="Coding" width="10px" src="https://raw.githubusercontent.com/7oSkaaa/7oSkaaa/refs/heads/main/Images/about_me.gif">
+
+
 <h1 align="center">Hi 👋, I'm H.W.S Diwyanjana</h1>
 <h3 align="center">A passionate developer from Sri Lanka</h3>
 ICT Undergraduate at the University of Vavuniya with a strong interest in Full-Stack and C# / .NET backend development.
