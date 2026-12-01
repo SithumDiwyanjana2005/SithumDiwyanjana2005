@@ -1,6 +1,4 @@
-
-  <img align="center" alt="Coding" width="10px" src="https://raw.githubusercontent.com/7oSkaaa/7oSkaaa/refs/heads/main/Images/about_me.gif">
-
+<p align="center" ><img alt="Coding" width="100px" src="https://raw.githubusercontent.com/7oSkaaa/7oSkaaa/refs/heads/main/Images/about_me.gif"></p> 
 
 <h1 align="center">Hi 👋, I'm H.W.S Diwyanjana</h1>
 <h3 align="center">A passionate developer from Sri Lanka</h3>
